@@ -22,13 +22,13 @@ function App() {
           exact
           path="/"
           element={
-            <RequireAuth>
+            // <RequireAuth>
               <Home />
-            </RequireAuth>
+            // </RequireAuth>
           }
         />
-        <Route exact path="auth/login" element={<Login />} />
-        <Route exact path="login" element={<LoginForm />} />
+        {/* <Route exact path="auth/login" element={<Login />} />
+        <Route exact path="login" element={<LoginForm />} /> */}
       </Routes>
     </div>
   );
